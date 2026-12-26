@@ -1,7 +1,7 @@
 {
   "name": "tabhan-icons",
   "displayName": "Tab's File Icons",
-  "version": "1.0.0",
+  "version": "1.0.1-dev",
   "description": "File icons for PHP, Twig, Symfony and Oro configuration YAML and TypeScript tests",
   "mayoi": ">=0.23.7",
   "contributes": {
