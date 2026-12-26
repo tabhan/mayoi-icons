@@ -12,23 +12,119 @@
     "twig-light": {
       "iconPath": "./twig-light.svg"
     },
-    "symfony": {
-      "iconPath": "./symfony.svg"
+    "html": {
+      "iconPath": "./html.svg"
     },
-    "symfony-light": {
-      "iconPath": "./symfony-light.svg"
+    "html-light": {
+      "iconPath": "./html-light.svg"
     },
-    "oro": {
-      "iconPath": "./oro.svg"
+    "tsx": {
+      "iconPath": "./tsx.svg"
     },
-    "oro-light": {
-      "iconPath": "./oro-light.svg"
+    "tsx-light": {
+      "iconPath": "./tsx-light.svg"
+    },
+    "js": {
+      "iconPath": "./js.svg"
+    },
+    "js-light": {
+      "iconPath": "./js-light.svg"
+    },
+    "python": {
+      "iconPath": "./python.svg"
+    },
+    "python-light": {
+      "iconPath": "./python-light.svg"
+    },
+    "css": {
+      "iconPath": "./css.svg"
+    },
+    "css-light": {
+      "iconPath": "./css-light.svg"
+    },
+    "scss": {
+      "iconPath": "./scss.svg"
+    },
+    "scss-light": {
+      "iconPath": "./scss-light.svg"
+    },
+    "yaml": {
+      "iconPath": "./yaml.svg"
+    },
+    "yaml-light": {
+      "iconPath": "./yaml-light.svg"
+    },
+    "route": {
+      "iconPath": "./route.svg"
+    },
+    "route-light": {
+      "iconPath": "./route-light.svg"
     },
     "test": {
       "iconPath": "./test.svg"
     },
     "test-light": {
       "iconPath": "./test-light.svg"
+    },
+    "feature": {
+      "iconPath": "./feature.svg"
+    },
+    "feature-light": {
+      "iconPath": "./feature-light.svg"
+    },
+    "steps": {
+      "iconPath": "./steps.svg"
+    },
+    "steps-light": {
+      "iconPath": "./steps-light.svg"
+    },
+    "folder-test": {
+      "iconPath": "./folder-test.svg"
+    },
+    "folder-test-light": {
+      "iconPath": "./folder-test-light.svg"
+    },
+    "folder-test-open": {
+      "iconPath": "./folder-test-open.svg"
+    },
+    "folder-test-open-light": {
+      "iconPath": "./folder-test-open-light.svg"
+    },
+    "folder-migrations": {
+      "iconPath": "./folder-migrations.svg"
+    },
+    "folder-migrations-light": {
+      "iconPath": "./folder-migrations-light.svg"
+    },
+    "folder-migrations-open": {
+      "iconPath": "./folder-migrations-open.svg"
+    },
+    "folder-migrations-open-light": {
+      "iconPath": "./folder-migrations-open-light.svg"
+    },
+    "folder-workflows": {
+      "iconPath": "./folder-workflows.svg"
+    },
+    "folder-workflows-light": {
+      "iconPath": "./folder-workflows-light.svg"
+    },
+    "folder-workflows-open": {
+      "iconPath": "./folder-workflows-open.svg"
+    },
+    "folder-workflows-open-light": {
+      "iconPath": "./folder-workflows-open-light.svg"
+    },
+    "folder-subscribers": {
+      "iconPath": "./folder-subscribers.svg"
+    },
+    "folder-subscribers-light": {
+      "iconPath": "./folder-subscribers-light.svg"
+    },
+    "folder-subscribers-open": {
+      "iconPath": "./folder-subscribers-open.svg"
+    },
+    "folder-subscribers-open-light": {
+      "iconPath": "./folder-subscribers-open-light.svg"
     }
   },
   "fileExtensions": {
@@ -37,85 +133,58 @@
     "php8": "php",
     "phpt": "php",
     "twig": "twig",
+    "html": "html",
+    "htm": "html",
+    "tsx": "tsx",
+    "js": "js",
+    "jsx": "js",
+    "mjs": "js",
+    "cjs": "js",
+    "py": "python",
+    "pyw": "python",
+    "pyi": "python",
+    "css": "css",
+    "scss": "scss",
+    "sass": "scss",
+    "yml": "yaml",
+    "yaml": "yaml",
     "test.ts": "test",
-    "spec.ts": "test",
     "test.tsx": "test",
-    "spec.tsx": "test"
+    "test.js": "test",
+    "test.jsx": "test",
+    "test.mjs": "test",
+    "test.cjs": "test",
+    "spec.ts": "test",
+    "spec.tsx": "test",
+    "spec.js": "test",
+    "spec.jsx": "test",
+    "spec.mjs": "test",
+    "spec.cjs": "test",
+    "feature": "feature",
+    "steps.ts": "steps"
   },
   "fileNames": {
-    "services.yml": "symfony",
-    "services.yaml": "symfony",
-    "services_dev.yml": "symfony",
-    "services_dev.yaml": "symfony",
-    "services_prod.yml": "symfony",
-    "services_prod.yaml": "symfony",
-    "services_test.yml": "symfony",
-    "services_test.yaml": "symfony",
-    "routing.yml": "symfony",
-    "routing.yaml": "symfony",
-    "routing_dev.yml": "symfony",
-    "routes.yml": "symfony",
-    "routes.yaml": "symfony",
-    "config/config.yml": "symfony",
-    "config/config_dev.yml": "symfony",
-    "config/config_prod.yml": "symfony",
-    "config/config_test.yml": "symfony",
-    "config/parameters.yml": "symfony",
-    "config/security.yml": "symfony",
-    "config/validation.yml": "symfony",
-    "config/validation.yaml": "symfony",
-    "config/packages/cache.yaml": "symfony",
-    "config/packages/doctrine.yaml": "symfony",
-    "config/packages/framework.yaml": "symfony",
-    "config/packages/mailer.yaml": "symfony",
-    "config/packages/messenger.yaml": "symfony",
-    "config/packages/monolog.yaml": "symfony",
-    "config/packages/routing.yaml": "symfony",
-    "config/packages/security.yaml": "symfony",
-    "config/packages/translation.yaml": "symfony",
-    "config/packages/twig.yaml": "symfony",
-    "config/packages/validator.yaml": "symfony",
-    "config/oro/acl_categories.yml": "oro",
-    "config/oro/acls.yml": "oro",
-    "config/oro/actions.yml": "oro",
-    "config/oro/address_format.yml": "oro",
-    "config/oro/api.yml": "oro",
-    "config/oro/api_frontend.yml": "oro",
-    "config/oro/app.yml": "oro",
-    "config/oro/assets.yml": "oro",
-    "config/oro/attributes.yml": "oro",
-    "config/oro/bundles.yml": "oro",
-    "config/oro/cache_metadata.yml": "oro",
-    "config/oro/channels.yml": "oro",
-    "config/oro/charts.yml": "oro",
-    "config/oro/configurable_permissions.yml": "oro",
-    "config/oro/dashboards.yml": "oro",
-    "config/oro/datagrids.yml": "oro",
-    "config/oro/entity.yml": "oro",
-    "config/oro/entity_config.yml": "oro",
-    "config/oro/entity_extend.yml": "oro",
-    "config/oro/entity_hidden_fields.yml": "oro",
-    "config/oro/features.yml": "oro",
-    "config/oro/help.yml": "oro",
-    "config/oro/integrations.yml": "oro",
-    "config/oro/jsmodules.yml": "oro",
-    "config/oro/lazy_services.yml": "oro",
-    "config/oro/locale_data.yml": "oro",
-    "config/oro/name_format.yml": "oro",
-    "config/oro/navigation.yml": "oro",
-    "config/oro/organization_types.yml": "oro",
-    "config/oro/permissions.yml": "oro",
-    "config/oro/placeholders.yml": "oro",
-    "config/oro/processes.yml": "oro",
-    "config/oro/query_designer.yml": "oro",
-    "config/oro/routing.yml": "oro",
-    "config/oro/sanitize.yml": "oro",
-    "config/oro/search.yml": "oro",
-    "config/oro/system_configuration.yml": "oro",
-    "config/oro/twig.yml": "oro",
-    "config/oro/website_search.yml": "oro",
-    "config/oro/websocket_routing.yml": "oro",
-    "config/oro/workflows.yml": "oro"
+    "route.ts": "route"
+  },
+  "folderNames": {
+    "test": "folder-test",
+    "tests": "folder-test",
+    "__tests__": "folder-test",
+    "e2e": "folder-test",
+    "migrations": "folder-migrations",
+    "migration-scripts": "folder-migrations",
+    "workflows": "folder-workflows",
+    "subscribers": "folder-subscribers"
+  },
+  "folderNamesExpanded": {
+    "test": "folder-test-open",
+    "tests": "folder-test-open",
+    "__tests__": "folder-test-open",
+    "e2e": "folder-test-open",
+    "migrations": "folder-migrations-open",
+    "migration-scripts": "folder-migrations-open",
+    "workflows": "folder-workflows-open",
+    "subscribers": "folder-subscribers-open"
   },
   "light": {
     "fileExtensions": {
@@ -124,85 +193,58 @@
       "php8": "php-light",
       "phpt": "php-light",
       "twig": "twig-light",
+      "html": "html-light",
+      "htm": "html-light",
+      "tsx": "tsx-light",
+      "js": "js-light",
+      "jsx": "js-light",
+      "mjs": "js-light",
+      "cjs": "js-light",
+      "py": "python-light",
+      "pyw": "python-light",
+      "pyi": "python-light",
+      "css": "css-light",
+      "scss": "scss-light",
+      "sass": "scss-light",
+      "yml": "yaml-light",
+      "yaml": "yaml-light",
       "test.ts": "test-light",
-      "spec.ts": "test-light",
       "test.tsx": "test-light",
-      "spec.tsx": "test-light"
+      "test.js": "test-light",
+      "test.jsx": "test-light",
+      "test.mjs": "test-light",
+      "test.cjs": "test-light",
+      "spec.ts": "test-light",
+      "spec.tsx": "test-light",
+      "spec.js": "test-light",
+      "spec.jsx": "test-light",
+      "spec.mjs": "test-light",
+      "spec.cjs": "test-light",
+      "feature": "feature-light",
+      "steps.ts": "steps-light"
     },
     "fileNames": {
-      "services.yml": "symfony-light",
-      "services.yaml": "symfony-light",
-      "services_dev.yml": "symfony-light",
-      "services_dev.yaml": "symfony-light",
-      "services_prod.yml": "symfony-light",
-      "services_prod.yaml": "symfony-light",
-      "services_test.yml": "symfony-light",
-      "services_test.yaml": "symfony-light",
-      "routing.yml": "symfony-light",
-      "routing.yaml": "symfony-light",
-      "routing_dev.yml": "symfony-light",
-      "routes.yml": "symfony-light",
-      "routes.yaml": "symfony-light",
-      "config/config.yml": "symfony-light",
-      "config/config_dev.yml": "symfony-light",
-      "config/config_prod.yml": "symfony-light",
-      "config/config_test.yml": "symfony-light",
-      "config/parameters.yml": "symfony-light",
-      "config/security.yml": "symfony-light",
-      "config/validation.yml": "symfony-light",
-      "config/validation.yaml": "symfony-light",
-      "config/packages/cache.yaml": "symfony-light",
-      "config/packages/doctrine.yaml": "symfony-light",
-      "config/packages/framework.yaml": "symfony-light",
-      "config/packages/mailer.yaml": "symfony-light",
-      "config/packages/messenger.yaml": "symfony-light",
-      "config/packages/monolog.yaml": "symfony-light",
-      "config/packages/routing.yaml": "symfony-light",
-      "config/packages/security.yaml": "symfony-light",
-      "config/packages/translation.yaml": "symfony-light",
-      "config/packages/twig.yaml": "symfony-light",
-      "config/packages/validator.yaml": "symfony-light",
-      "config/oro/acl_categories.yml": "oro-light",
-      "config/oro/acls.yml": "oro-light",
-      "config/oro/actions.yml": "oro-light",
-      "config/oro/address_format.yml": "oro-light",
-      "config/oro/api.yml": "oro-light",
-      "config/oro/api_frontend.yml": "oro-light",
-      "config/oro/app.yml": "oro-light",
-      "config/oro/assets.yml": "oro-light",
-      "config/oro/attributes.yml": "oro-light",
-      "config/oro/bundles.yml": "oro-light",
-      "config/oro/cache_metadata.yml": "oro-light",
-      "config/oro/channels.yml": "oro-light",
-      "config/oro/charts.yml": "oro-light",
-      "config/oro/configurable_permissions.yml": "oro-light",
-      "config/oro/dashboards.yml": "oro-light",
-      "config/oro/datagrids.yml": "oro-light",
-      "config/oro/entity.yml": "oro-light",
-      "config/oro/entity_config.yml": "oro-light",
-      "config/oro/entity_extend.yml": "oro-light",
-      "config/oro/entity_hidden_fields.yml": "oro-light",
-      "config/oro/features.yml": "oro-light",
-      "config/oro/help.yml": "oro-light",
-      "config/oro/integrations.yml": "oro-light",
-      "config/oro/jsmodules.yml": "oro-light",
-      "config/oro/lazy_services.yml": "oro-light",
-      "config/oro/locale_data.yml": "oro-light",
-      "config/oro/name_format.yml": "oro-light",
-      "config/oro/navigation.yml": "oro-light",
-      "config/oro/organization_types.yml": "oro-light",
-      "config/oro/permissions.yml": "oro-light",
-      "config/oro/placeholders.yml": "oro-light",
-      "config/oro/processes.yml": "oro-light",
-      "config/oro/query_designer.yml": "oro-light",
-      "config/oro/routing.yml": "oro-light",
-      "config/oro/sanitize.yml": "oro-light",
-      "config/oro/search.yml": "oro-light",
-      "config/oro/system_configuration.yml": "oro-light",
-      "config/oro/twig.yml": "oro-light",
-      "config/oro/website_search.yml": "oro-light",
-      "config/oro/websocket_routing.yml": "oro-light",
-      "config/oro/workflows.yml": "oro-light"
+      "route.ts": "route-light"
+    },
+    "folderNames": {
+      "test": "folder-test-light",
+      "tests": "folder-test-light",
+      "__tests__": "folder-test-light",
+      "e2e": "folder-test-light",
+      "migrations": "folder-migrations-light",
+      "migration-scripts": "folder-migrations-light",
+      "workflows": "folder-workflows-light",
+      "subscribers": "folder-subscribers-light"
+    },
+    "folderNamesExpanded": {
+      "test": "folder-test-open-light",
+      "tests": "folder-test-open-light",
+      "__tests__": "folder-test-open-light",
+      "e2e": "folder-test-open-light",
+      "migrations": "folder-migrations-open-light",
+      "migration-scripts": "folder-migrations-open-light",
+      "workflows": "folder-workflows-open-light",
+      "subscribers": "folder-subscribers-open-light"
     }
   }
 }

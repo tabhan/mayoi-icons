@@ -1,22 +1,42 @@
 # tabhan-icons
 
 A [Mayoi](https://github.com/sorrycc/Mayoi) plugin that is only a file icon theme, **Tab's Icons**. It gives icons to
-the files below, in a colour for dark windows and a darker one for light windows. Every other file and every folder
-keeps Mayoi's built-in icon. The plugin has no code: nothing runs, and nothing is written in your projects.
+the files and folders below, in a colour for dark windows and a darker one for light windows. Every other file and
+folder keeps Mayoi's built-in icon. The plugin has no code: nothing runs, and nothing is written in your projects.
 
-## What it covers
+The icons are original line drawings on one system, matching Mayoi's own: a 24 by 24 grid, strokes of 2 with round
+ends, no fill.
 
-| Icon | Files |
-| --- | --- |
-| <img src="icons/php.svg" width="16" height="16" alt=""> PHP (`<?`, purple) | `*.php`, `*.phtml`, `*.php8`, `*.phpt` |
-| <img src="icons/twig.svg" width="16" height="16" alt=""> Twig (`{%`, green) | `*.twig` |
-| <img src="icons/symfony.svg" width="16" height="16" alt=""> Symfony configuration (sliders, teal) | `services.yml`, `services.yaml`, the `services_dev`, `services_prod` and `services_test` forms of both, `routing.yml`, `routing.yaml`, `routing_dev.yml`, `routes.yml`, `routes.yaml` anywhere |
-| | `config/config.yml` and its `_dev`, `_prod`, `_test` forms, `config/parameters.yml`, `config/security.yml`, `config/validation.yml` (or `.yaml`) |
-| | `config/packages/` `cache`, `doctrine`, `framework`, `mailer`, `messenger`, `monolog`, `routing`, `security`, `translation`, `twig`, `validator` (`.yaml`) |
-| <img src="icons/oro.svg" width="16" height="16" alt=""> Oro configuration (hexagon, orange) | In a `config/oro/` folder (such as `Resources/config/oro/`): `acl_categories`, `acls`, `actions`, `address_format`, `api`, `api_frontend`, `app`, `assets`, `attributes`, `bundles`, `cache_metadata`, `channels`, `charts`, `configurable_permissions`, `dashboards`, `datagrids`, `entity`, `entity_config`, `entity_extend`, `entity_hidden_fields`, `features`, `help`, `integrations`, `jsmodules`, `lazy_services`, `locale_data`, `name_format`, `navigation`, `organization_types`, `permissions`, `placeholders`, `processes`, `query_designer`, `routing`, `sanitize`, `search`, `system_configuration`, `twig`, `website_search`, `websocket_routing`, `workflows` (`.yml`) |
-| <img src="icons/test.svg" width="16" height="16" alt=""> TypeScript tests (flask, blue) | `*.test.ts`, `*.spec.ts`, `*.test.tsx`, `*.spec.tsx` |
+## Files
 
-Names are matched in any case. A `routing.yml` in `config/oro/` takes the Oro icon, any other the Symfony one.
+| Icon | | Files |
+| --- | --- | --- |
+| <img src="icons/php.svg" width="16" height="16" alt="PHP"> | PHP | `*.php`, `*.phtml`, `*.php8`, `*.phpt` |
+| <img src="icons/twig.svg" width="16" height="16" alt="Twig"> | Twig | `*.twig` |
+| <img src="icons/html.svg" width="16" height="16" alt="HTML"> | HTML | `*.html`, `*.htm` |
+| <img src="icons/tsx.svg" width="16" height="16" alt="TSX"> | TSX | `*.tsx` |
+| <img src="icons/js.svg" width="16" height="16" alt="JavaScript"> | JavaScript | `*.js`, `*.jsx`, `*.mjs`, `*.cjs` |
+| <img src="icons/python.svg" width="16" height="16" alt="Python"> | Python | `*.py`, `*.pyw`, `*.pyi` |
+| <img src="icons/css.svg" width="16" height="16" alt="CSS"> | CSS | `*.css` |
+| <img src="icons/scss.svg" width="16" height="16" alt="SCSS"> | SCSS, Sass | `*.scss`, `*.sass` |
+| <img src="icons/yaml.svg" width="16" height="16" alt="YAML"> | YAML | `*.yml`, `*.yaml` |
+| <img src="icons/route.svg" width="16" height="16" alt="API route"> | API route | `route.ts` |
+| <img src="icons/test.svg" width="16" height="16" alt="Test"> | Test | `*.test.*` and `*.spec.*` with `ts`, `tsx`, `js`, `jsx`, `mjs`, `cjs` |
+| <img src="icons/feature.svg" width="16" height="16" alt="Feature"> | Gherkin feature | `*.feature` |
+| <img src="icons/steps.svg" width="16" height="16" alt="Steps"> | Step definitions | `*.steps.ts` |
+
+Other TypeScript files (`*.ts`, `*.d.ts`) keep Mayoi's icon.
+
+## Folders
+
+Each has a closed and an open icon.
+
+| Icon | | Folder names |
+| --- | --- | --- |
+| <img src="icons/folder-test.svg" width="16" height="16" alt="Test folder"> | Tests | `test`, `tests`, `__tests__`, `e2e` |
+| <img src="icons/folder-migrations.svg" width="16" height="16" alt="Migrations folder"> | Migrations | `migrations`, `migration-scripts` |
+| <img src="icons/folder-workflows.svg" width="16" height="16" alt="Workflows folder"> | Workflows | `workflows` |
+| <img src="icons/folder-subscribers.svg" width="16" height="16" alt="Subscribers folder"> | Subscribers | `subscribers` |
 
 ## Requirements
 
@@ -56,18 +76,18 @@ mayoi settings unset iconTheme
 mayoi plugin update tabhan-icons
 ```
 
-The `main` branch holds only released versions. `mayoi plugin install tabhan/mayoi-icons@v1.0.0` stays on that
+The `main` branch holds only released versions. `mayoi plugin install tabhan/mayoi-icons@v1.0.1` stays on that
 release, and `@develop` follows the development branch. `mayoi plugin remove tabhan-icons` removes the plugin.
 
 ## Limits
 
-- A theme matches names, extensions and the end of a path, never the content. A YAML file with another name keeps
-  Mayoi's icon, even if it configures services or Oro; so do the files of the folders under `config/oro/`, such as
-  `config/oro/workflows/`, whose names are free.
+- A theme matches names and extensions, never the content. It cannot give an icon to "any file in this folder".
+- A folder name gets its icon wherever it appears, in every project.
+- A test or steps file takes its own icon before that of its extension: `a.test.js` is a test, not JavaScript.
 - Only one file icon theme is active at a time. With another one chosen, you do not get these icons.
-- A place that shows a file's name without its folder cannot tell the `config/` entries, so it shows Mayoi's icon.
-- To give another file one of these icons, use Mayoi's `iconThemeAssociations` setting with the ids `php`, `twig`,
-  `symfony`, `oro` and `test` (`-light` added for the light colour). An association applies in dark and light windows.
+- Theme icons keep their own colours; they do not follow Mayoi's accent colour.
+- To give another file or folder one of these icons, use Mayoi's `iconThemeAssociations` setting with an icon's file
+  name without `.svg`, such as `test` or `folder-test`. An association applies in dark and light windows.
 
 ## Development
 
